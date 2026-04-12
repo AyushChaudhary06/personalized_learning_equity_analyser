@@ -1,0 +1,13 @@
+name,age,score_1,score_2,score_3,learning_time_per_day,interaction_level,background_group,recommended_level
+Aarav,14,48,52,55,1.5,Low,Beginner,Easy
+Diya,15,58,61,60,2.0,Medium,Beginner,Easy
+Kabir,16,64,66,68,2.5,Medium,Intermediate,Medium
+Anaya,15,72,75,74,2.5,High,Intermediate,Medium
+Rohan,17,83,85,88,3.5,High,Advanced,Hard
+Meera,16,79,81,80,3.0,High,Advanced,Hard
+Vivaan,14,55,57,59,1.5,Low,Beginner,Easy
+Ira,13,67,70,69,2.5,Medium,Intermediate,Medium
+Arjun,17,88,90,92,4.0,High,Advanced,Hard
+Sara,15,62,63,65,2.0,Medium,Intermediate,Medium
+Dev,16,50,54,53,1.5,Low,Beginner,Easy
+Naina,17,76,78,79,3.0,High,Advanced,Hard

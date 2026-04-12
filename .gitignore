@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+node_modules/
+.env
+backend/.env
+frontend/.env
+ml_model/artifacts/*.pkl
